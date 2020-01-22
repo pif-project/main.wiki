@@ -11,7 +11,12 @@ https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100263
 - Embryo Lysate Fractionations (10 Day Old Murine): lysates were separated (using a ProteoSep HPRP HPLC column) and fractions collected
 - Goat Anti-Human-IDE or Anti-Kv1.3b channel antibody
 - Chicken Anti-Goat IgG Alexa 647 for the Anti-IDE and anti-Kv1.3b
-- **Biotin labeled PIF** binding was determined by using streptavidin labeled Alexafluor-647 fluorescence dye
+- **Biotin labeled PIF** binding was determined by using streptavidin labeled Alexafluor-647 fluorescence dye  
+
+_Results: Significant anti-IDE, while limited anti-Kv1.3b antibody-binding to Biotin-PIF positive lysates HPLC fractions were documented._
+
+`Ne permet pas du tout de conclure à une interaction directe PIF-IDE ou PIF-Kv1.3b`
+
 
 
 ProtoArray Human Protein Microarrays v5.0
