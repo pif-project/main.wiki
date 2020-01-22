@@ -3,11 +3,10 @@
 ## Insight into PreImplantation Factor (PIF*) Mechanism for Embryo Protection and Development: Target Oxidative Stress and Protein Misfolding (PDI and HSP) through essential RIKP binding  
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100263
 
-## Methods
 - Synthetic PIF (MVRIKPGSANKPSDD)
-- scrambled PIF (GRVDPSNKSMPKDIA)
+- Scrambled PIF (GRVDPSNKSMPKDIA) 
 
-
+***
 
 ### Microarray Assay
 `But : l'analyse du contenu des fractions PIF-positives par LC/MS/MS donne une idée des partenaires potentiels + recherche par anticorps de IDE et Kv1.3b dans ces fractions`
@@ -30,7 +29,11 @@ _Results_:
 `But : confirmer méthode avec biotine (ci-dessus)`
 - A PIF-resin affinity column was specifically designed for this study, to replace the commonly used multistep method.
 
+**IDE et Kv1.3b ne sont à nouveau pas retrouvées. Le recouvrement entre les deux méthodes est très faible : seulement 10 protéines (certainement le hasard du bruit de fond).**
+***
+
 ### Alexa-PIF Interaction with Human Proteome Array
 - ProtoArray Human Protein Microarrays v5.0
 - 9000 possible targets
 
+**Aucune mention de cette expérience dans les résultats !!! Seulement des renvois vers la ref. 23...**
