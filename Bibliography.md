@@ -17,6 +17,9 @@ _Results: Significant anti-IDE, while limited anti-Kv1.3b antibody-binding to Bi
 
 `Ne permet pas du tout de conclure à une interaction directe PIF-IDE ou PIF-Kv1.3b`
 
-
+### PIF-resin Affinity Chromatography
+`But : confirmer méthode avec biotine`
+- A PIF-resin affinity column was specifically designed for this study, to replace the commonly used multistep method.
+- 
 
 ProtoArray Human Protein Microarrays v5.0
