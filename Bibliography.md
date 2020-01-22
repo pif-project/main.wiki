@@ -1,8 +1,17 @@
 # PIF targets
 
-### Insight into PreImplantation Factor (PIF*) Mechanism for Embryo Protection and Development: Target Oxidative Stress and Protein Misfolding (PDI and HSP) through essential RIKP binding  
+## Insight into PreImplantation Factor (PIF*) Mechanism for Embryo Protection and Development: Target Oxidative Stress and Protein Misfolding (PDI and HSP) through essential RIKP binding  
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100263
 
-Microarray Assay
-- Alexa-PIF (marker = AlexaFluor 647)
-- Microarrays = ProtoArray Human Protein Microarrays v5.0
+## Methods
+- Synthetic PIF (MVRIKPGSANKPSDD)
+- scrambled PIF (GRVDPSNKSMPKDIA)
+
+### Microarray Assay
+- Embryo Lysate Fractionations (10 Day Old Murine): lysates were separated (using a ProteoSep HPRP HPLC column) and fractions collected
+- Goat Anti-Human-IDE or Anti-Kv1.3b channel antibody
+- Chicken Anti-Goat IgG Alexa 647 for the Anti-IDE and anti-Kv1.3b
+- **Biotin labeled PIF** binding was determined by using streptavidin labeled Alexafluor-647 fluorescence dye
+
+
+ProtoArray Human Protein Microarrays v5.0
