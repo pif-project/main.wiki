@@ -1,6 +1,6 @@
 # PIF targets
 
-## Insight into PreImplantation Factor (PIF*) Mechanism for Embryo Protection and Development: Target Oxidative Stress and Protein Misfolding (PDI and HSP) through essential RIKP binding  
+## ARTICLE: Insight into PreImplantation Factor (PIF*) Mechanism for Embryo Protection and Development: Target Oxidative Stress and Protein Misfolding (PDI and HSP) through essential RIKP binding  
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100263
 
 - Synthetic PIF (MVRIKPGSANKPSDD)
