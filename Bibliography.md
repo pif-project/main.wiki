@@ -7,15 +7,24 @@ https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100263
 - Synthetic PIF (MVRIKPGSANKPSDD)
 - scrambled PIF (GRVDPSNKSMPKDIA)
 
+
+
 ### Microarray Assay
+`But : l'analyse du contenu des fractions PIF-positives donne une idée des partenaires potentiels + recherche par anticorps de IDE et Kv1.3b dans ces fractions`
 - Embryo Lysate Fractionations (10 Day Old Murine): lysates were separated (using a ProteoSep HPRP HPLC column) and fractions collected
 - Goat Anti-Human-IDE or Anti-Kv1.3b channel antibody
 - Chicken Anti-Goat IgG Alexa 647 for the Anti-IDE and anti-Kv1.3b
 - **Biotin labeled PIF** binding was determined by using streptavidin labeled Alexafluor-647 fluorescence dye  
 
-_Results: Significant anti-IDE, while limited anti-Kv1.3b antibody-binding to Biotin-PIF positive lysates HPLC fractions were documented._
+_Results_:
+- _Biotin-PIF was found to bind in a significant manner to only to a limited number of spots 6 out of 96_
+- _Significant anti-IDE, while limited anti-Kv1.3b antibody-binding to Biotin-PIF positive lysates HPLC fractions were documented._
 
-`Ne permet pas du tout de conclure à une interaction directe PIF-IDE ou PIF-Kv1.3b`
+**Dans aucune des 6 fractions, on ne retrouve IDE ou Kv1.3b directement par LC/MS/MS : il faut passer par des anticorps (et ça ne permet pas du tout de conclure à une interaction directe PIF-IDE ou PIF-Kv1.3b)**
+
+***
+
+
 
 ### PIF-resin Affinity Chromatography
 `But : confirmer méthode avec biotine (ci-dessus)`
