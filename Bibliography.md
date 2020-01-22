@@ -10,7 +10,7 @@ https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100263
 
 
 ### Microarray Assay
-`But : l'analyse du contenu des fractions PIF-positives donne une idée des partenaires potentiels + recherche par anticorps de IDE et Kv1.3b dans ces fractions`
+`But : l'analyse du contenu des fractions PIF-positives par LC/MS/MS donne une idée des partenaires potentiels + recherche par anticorps de IDE et Kv1.3b dans ces fractions`
 - Embryo Lysate Fractionations (10 Day Old Murine): lysates were separated (using a ProteoSep HPRP HPLC column) and fractions collected
 - Goat Anti-Human-IDE or Anti-Kv1.3b channel antibody
 - Chicken Anti-Goat IgG Alexa 647 for the Anti-IDE and anti-Kv1.3b
