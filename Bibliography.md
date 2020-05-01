@@ -37,3 +37,7 @@ _Results_:
 - 9000 possible targets
 
 **Aucune mention de cette expérience dans les résultats !!! Seulement des renvois vers la ref. 23...**
+
+***
+
+**Les autres résultats correspondent l'étude purement _in silico_ (docking) de la fixation de PIF et des résidus impliqués.**
