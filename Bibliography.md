@@ -40,4 +40,4 @@ _Results_:
 
 ***
 
-**Les autres résultats correspondent l'étude purement _in silico_ (docking) de la fixation de PIF et des résidus impliqués.**
+**Les autres résultats correspondent à l'étude purement _in silico_ (docking) de la fixation de PIF et des résidus impliqués.**
