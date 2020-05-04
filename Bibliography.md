@@ -43,21 +43,19 @@ _Results_:
 **Les autres résultats correspondent à l'étude purement _in silico_ (docking) de la fixation de PIF et des résidus impliqués.**
 
 
-##(2010) A genomic and proteomic investigation of the impact of preimplantation factor on human decidual cells
+
+## (2010) A genomic and proteomic investigation of the impact of preimplantation factor on human decidual cells
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2867836/
 
-
-
-
-Microarray analysis
+### Microarray analysis
 Affymetrix (Santa Clara, CA) U133 Plus 2.0 Array (18,400 human genes)
 
 
-Mass spectrometry analysis
+### Mass spectrometry analysis
 nanoliquid chromatography/mass spectrometry on an LTQ-Orbitrap XL tandem mass spectrometer
 
-But : observer l'effet de l'ajout de PIF sur le protéome et le transcriptome de cellules HESC (human endometrial stromal cells) et FTDC (first-trimester decidua cultures).
+`But : observer l'effet de l'ajout de PIF sur le protéome et le transcriptome de cellules HESC (human endometrial stromal cells) et FTDC (first-trimester decidua cultures).`
 
 
 Results
@@ -79,10 +77,10 @@ Aucune protéine ribosomale n'est retrouvée dans les analyses du transcriptome 
 L'article date de 2010.
 De nombreux articles plus récents indiquent que des variations dans l'expression des protéines ribosomales sont associées à l'immunité et à différents cancers.
 Exemples :
-10.1093/jmcb/mjv014
-10.1186/s13059-016-1104-z
-10.1046/j.1432-0436.2000.660203.x
-10.15252/embr.201846620
+10.1093/jmcb/mjv014  
+10.1186/s13059-016-1104-z  
+10.1046/j.1432-0436.2000.660203.x  
+10.15252/embr.201846620  
 
 Il est donc possible que PIF agissent sur cette voie.
 
@@ -98,16 +96,16 @@ Note 1 : https://www.researchgate.net/post/Do_you_know_what_is_the_threshold_for
 
 
 
-Alexa-PIF interaction with human proteome array
-But : Trouver des cibles directes de PIF (ref. 23 dans l'article ci-dessus).
+### Alexa-PIF interaction with human proteome array
+`But : Trouver des cibles directes de PIF (ref. 23 dans l'article ci-dessus).`
 Sur les xxxx protéines de la ProtoArray, PIF n'interagirait directement qu'avec IDE (insulin-degrading enzyme) et KCNAB1 (K+ voltage-gated channel, shaker-subfamily).
 :warning: Comment PIF pourrait-il alors réguler les immune et apoptotic pathways ?
 
 
 
 
-Expression of Toll-like receptor-2 in FTDC
-But : To confirm PIF’s effects on TLR 2, we demonstrated by Western blot analysis that PIF increased TLR2 protein expression by ~90%
+### Expression of Toll-like receptor-2 in FTDC
+`But : To confirm PIF’s effects on TLR 2, we demonstrated by Western blot analysis that PIF increased TLR2 protein expression by ~90%`
 
 "TLR6 was increased 2.1-fold, which interacts with TLR 2 to mediate cellular response to bacterial lipoproteins."
 Sauf que cet effet (faible) sur TLR6 n'est rapporté nulle part ailleurs dans l'article !! L'expérience ci-dessus est donc inutile.
