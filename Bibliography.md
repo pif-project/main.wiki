@@ -69,7 +69,7 @@ _Results_:
 Les valeurs de sous-expression sont négatives. Cela indiquerait l'utilisation d'un log(), e.g. Fold = log(0.01) = -2 pour 100 fois sous-exprimé. Or les valeurs vont de 60.7 à -33.1. Cela signifierait que IRAK1BP1 est 10^53 fois plus exprimée que dans le contrôle (ce qui est impossible).
 
 
-**Proteomique différentielle (Table 2)**  
+#### Proteomique différentielle (Table 2)
 La protéine la plus surexprimée après ajout de PIF est la protéine ribosomale RPS23. Elle est surexprimée d'un facteur 10, devant la Calpain small subunit 1 (facteur 6).  
 Sur les 31 protéines surexprimées d'un facteur >1.6 (Note 1), on compte pas moins de 9 protéines ribosomales.
 Cela n'est discuté nulle part dans l'article.  
@@ -86,13 +86,13 @@ https://doi.org/10.15252/embr.201846620
 
 Il est donc possible que PIF agisse sur cette voie.  
 
-On note aussi (non discuté dans l'article) que la protéine avec la plus forte variation d'expression est ERLIN1 (ER Lipid Raft Associated 1), négativement régulée d'un facteur 100. ???????????????????????????  
-
+On note aussi (non discuté dans l'article) que la protéine avec la plus forte variation d'expression est ERLIN1 (ER Lipid Raft Associated 1), négativement régulée d'un facteur 100.  
+_The protein encoded by this gene is part of a protein complex that mediates degradation of inositol 1,4,5-trisphosphate receptors in the endoplasmic reticulum. The encoded protein also binds cholesterol and regulates the SREBP signaling pathway, which promotes cellular cholesterol homeostasis. Defects in this gene have been associated with spastic paraplegia 62._  
 
 Note 1 : https://www.researchgate.net/post/Do_you_know_what_is_the_threshold_for_up_and_down-regulation_in_proteomics
 
 
-**Autre remarques**  
+#### Autre remarques
 Il n'y a aucun recouvrement entre les Tables 1 et 2 : la régulation au niveau transcriptionnel ne se répercute(rait) pas au niveau des protéines.  
 Seuls IRAK1BP1 (immune pathway) et BCL2 (apoptotic pathway) sont communs aux Tables 1 et 3, i.e. transcriptomique dans les HESC et les FTDC, respectivement.  
 De plus, IRAK1BP1 est le plus surexprimé de la Table 1, tandis que BCL2 est le plus réprimé de la Table 3.  
