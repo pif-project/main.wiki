@@ -41,3 +41,76 @@ _Results_:
 ***
 
 **Les autres résultats correspondent à l'étude purement _in silico_ (docking) de la fixation de PIF et des résidus impliqués.**
+
+
+##(2010) A genomic and proteomic investigation of the impact of preimplantation factor on human decidual cells
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2867836/
+
+
+
+
+Microarray analysis
+Affymetrix (Santa Clara, CA) U133 Plus 2.0 Array (18,400 human genes)
+
+
+Mass spectrometry analysis
+nanoliquid chromatography/mass spectrometry on an LTQ-Orbitrap XL tandem mass spectrometer
+
+But : observer l'effet de l'ajout de PIF sur le protéome et le transcriptome de cellules HESC (human endometrial stromal cells) et FTDC (first-trimester decidua cultures).
+
+
+Results
+Table 1. PIF effect on HESC genome
+Table 2. PIF effect on HESC proteins
+Table 3. PIF effect on FTDC genome
+
+:warning: Erreur dans les Tables 1 et 3
+Les valeurs de sous-expression sont négatives. Cela indiquerait l'utilisation d'un log(), e.g. Fold = log(0.01) = -2 pour 100 fois sous-exprimé. Or les valeurs vont de 60.7 à -33.1. Cela signifierait que IRAK1BP1 est 10^53 fois plus exprimée que dans le contrôle (ce qui est impossible).
+
+
+Proteomique différentielle (Table 2)
+La protéine la plus surexprimée après ajout de PIF est la protéine ribosomale RPS23. Elle est surexprimée d'un facteur 10, devant la Calpain small subunit 1 (facteur 6).
+Sur les 31 protéines surexprimées d'un facteur >1.6 (Note 1), on compte pas moins de 9 protéines ribosomales.
+Cela n'est discuté nulle part dans l'article.
+
+Aucune protéine ribosomale n'est retrouvée dans les analyses du transcriptome (Tables 1 et 3). Si ces expériences de transcriptomique sont valables, alors il s'agirait donc d'une régulation (post-)traductionnelle.
+
+L'article date de 2010.
+De nombreux articles plus récents indiquent que des variations dans l'expression des protéines ribosomales sont associées à l'immunité et à différents cancers.
+Exemples :
+10.1093/jmcb/mjv014
+10.1186/s13059-016-1104-z
+10.1046/j.1432-0436.2000.660203.x
+10.15252/embr.201846620
+
+Il est donc possible que PIF agissent sur cette voie.
+
+On note aussi (non discuté dans l'article) que la protéine avec la plus forte variation d'expression est ERLIN1 (ER Lipid Raft Associated 1), négativement régulée d'un facteur 100. ???????????????????????????
+
+
+Note 1 : https://www.researchgate.net/post/Do_you_know_what_is_the_threshold_for_up_and_down-regulation_in_proteomics
+
+
+* Il n'y a aucun recouvrement entre les Tables 1 et 2 : la régulation au niveau transcriptionnel ne se répercute(rait) pas au niveau des protéines.
+* Seuls IRAK1BP1 (immune pathway) et BCL2 (apoptotic pathway) sont communs aux Tables 1 et 3, i.e. transcriptomique dans les HESC et les FTDC, respectivement.
+* De plus, IRAK1BP1 est le plus surexprimé de la Table 1, tandis que BCL2 est le plus réprimé de la Table 3.
+
+
+
+Alexa-PIF interaction with human proteome array
+But : Trouver des cibles directes de PIF (ref. 23 dans l'article ci-dessus).
+Sur les xxxx protéines de la ProtoArray, PIF n'interagirait directement qu'avec IDE (insulin-degrading enzyme) et KCNAB1 (K+ voltage-gated channel, shaker-subfamily).
+:warning: Comment PIF pourrait-il alors réguler les immune et apoptotic pathways ?
+
+
+
+
+Expression of Toll-like receptor-2 in FTDC
+But : To confirm PIF’s effects on TLR 2, we demonstrated by Western blot analysis that PIF increased TLR2 protein expression by ~90%
+
+"TLR6 was increased 2.1-fold, which interacts with TLR 2 to mediate cellular response to bacterial lipoproteins."
+Sauf que cet effet (faible) sur TLR6 n'est rapporté nulle part ailleurs dans l'article !! L'expérience ci-dessus est donc inutile.
+De plus, il n'y a aucun barre d'erreur sur le barplot : le Western blot n'a même pas été répliqué !!
+
+
