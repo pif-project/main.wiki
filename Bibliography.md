@@ -69,7 +69,12 @@ _Results_:
 Les valeurs de sous-expression sont négatives. Cela indiquerait l'utilisation d'un log(), e.g. Fold = log(0.01) = -2 pour 100 fois sous-exprimé. Or les valeurs vont de 60.7 à -33.1. Cela signifierait que IRAK1BP1 est 10^53 fois plus exprimée que dans le contrôle (ce qui est impossible).
 
 
-#### Proteomique différentielle (Table 2)
+#### Génomique différentielle (Table 1)
+```
+Surexpression du gène Down syndrome cell adhesion like 1 (DSCAML1) d'un facteur 16.
+```
+
+#### Protéomique différentielle (Table 2)
 La protéine la plus surexprimée après ajout de PIF est la protéine ribosomale RPS23. Elle est surexprimée d'un facteur 10, devant la Calpain small subunit 1 (facteur 6).  
 Sur les 31 protéines surexprimées d'un facteur >1.6 (Note 1), on compte pas moins de 9 protéines ribosomales.
 Cela n'est discuté nulle part dans l'article.  
@@ -94,7 +99,7 @@ Note 1 : https://www.researchgate.net/post/Do_you_know_what_is_the_threshold_for
 
 #### Autre remarques
 Il n'y a aucun recouvrement entre les Tables 1 et 2 : la régulation au niveau transcriptionnel ne se répercute(rait) pas au niveau des protéines.  
-Seuls IRAK1BP1 (immune pathway) et BCL2 (apoptotic pathway) sont communs aux Tables 1 et 3, i.e. transcriptomique dans les HESC et les FTDC, respectivement.  
+Seuls IRAK1BP1 (_immune pathway_) et BCL2 (_apoptotic pathway_) sont communs aux Tables 1 et 3, i.e. transcriptomique dans les HESC et les FTDC, respectivement.  
 De plus, IRAK1BP1 est le plus surexprimé de la Table 1, tandis que BCL2 est le plus réprimé de la Table 3.  
 
 ***
@@ -103,7 +108,7 @@ De plus, IRAK1BP1 est le plus surexprimé de la Table 1, tandis que BCL2 est le 
 `But : Trouver des cibles directes de PIF (ref. 23 dans l'article ci-dessus).`  
 
 Sur les 9000 protéines de la ProtoArray, PIF n'interagirait directement qu'avec IDE (insulin-degrading enzyme) et KCNAB1 (K+ voltage-gated channel, shaker-subfamily).  
-:warning: Comment PIF pourrait-il alors réguler les immune et apoptotic pathways ?
+:warning: Comment PIF pourrait-il alors réguler les _immune_ et _apoptotic pathways_ ?
 
 ***
 
